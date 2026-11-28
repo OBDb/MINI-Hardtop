@@ -1,6 +1,9 @@
 command_id: 6F1.612.2256D7|e=12,fc=1
 test_cases:
 - expected_values:
+    HARDTOP_FRP: 203.96
+  response: 612F1056256D727D6
+- expected_values:
     HARDTOP_FRP: 209.5
   response: 612F1056256D728EB
 - expected_values:
@@ -15,6 +18,9 @@ test_cases:
 - expected_values:
     HARDTOP_FRP: 348.64
   response: 612F1056256D74418
+- expected_values:
+    HARDTOP_FRP: 351.5
+  response: 612F1056256D744A7
 - expected_values:
     HARDTOP_FRP: 401.4
   response: 612F1056256D74E66
