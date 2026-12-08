@@ -23,6 +23,11 @@
     {"id": "HARDTOP_HVBAT_SOC_MAX", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery charge, maximum"},
     {"id": "HARDTOP_HVBAT_SOC_MIN", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery charge, minimum"}
   ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "DDBF"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_CELL_V_MIN", "path": "Engine", "fmt": {           "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Lowest cell voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_MAX", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Highest cell voltage"}
+  ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "DDC0"}, "freq": 30, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "HARDTOP_HVBAT_CT_MIN", "path": "Battery", "fmt": {           "len": 16, "max": 327.67, "min": -327.67, "div": 100, "sign": true, "unit": "celsius" }, "name": "HV battery cell temperature, minimum"},
@@ -57,6 +62,108 @@
     {"id": "HARDTOP_HVBAT_C_OCV_AVG",        "path": "Battery", "fmt": {"bix": 272, "len": 16, "max": 6.5535,                 "div": 10000,               "unit": "volts"       }, "name": "Cell OCV, average"},
     {"id": "HARDTOP_HVBAT_IMPEDANCE_ALPHA",  "path": "Battery", "fmt": {"bix": 288, "len": 16, "max": 6.5535,                 "div": 10000,               "unit": "scalar"      }, "name": "Aging factor"}
   ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54A"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, second reading"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54B"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_V_3", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, third reading"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54D"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E553"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_CELL_V_MIN_07", "path": "Battery", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, min"},
+    {"id": "HARDTOP_HVBAT_CELL_V_MAX_07", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, max"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E554"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_CELL_V_01", "path": "Battery", "fmt": {             "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 1 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_02", "path": "Battery", "fmt": {"bix": 16,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 2 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_03", "path": "Battery", "fmt": {"bix": 32,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 3 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_04", "path": "Battery", "fmt": {"bix": 48,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 4 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_05", "path": "Battery", "fmt": {"bix": 64,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 5 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_06", "path": "Battery", "fmt": {"bix": 80,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 6 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_07", "path": "Battery", "fmt": {"bix": 96,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 7 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_08", "path": "Battery", "fmt": {"bix": 112,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 8 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_09", "path": "Battery", "fmt": {"bix": 128,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 9 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_10", "path": "Battery", "fmt": {"bix": 144,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 10 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_11", "path": "Battery", "fmt": {"bix": 160,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 11 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_12", "path": "Battery", "fmt": {"bix": 176,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 12 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_13", "path": "Battery", "fmt": {"bix": 192,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 13 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_14", "path": "Battery", "fmt": {"bix": 208,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 14 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_15", "path": "Battery", "fmt": {"bix": 224,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 15 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_16", "path": "Battery", "fmt": {"bix": 240,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 16 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_17", "path": "Battery", "fmt": {"bix": 256,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 17 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_18", "path": "Battery", "fmt": {"bix": 272,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 18 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_19", "path": "Battery", "fmt": {"bix": 288,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 19 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_20", "path": "Battery", "fmt": {"bix": 304,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 20 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_21", "path": "Battery", "fmt": {"bix": 320,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 21 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_22", "path": "Battery", "fmt": {"bix": 336,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 22 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_23", "path": "Battery", "fmt": {"bix": 352,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 23 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_24", "path": "Battery", "fmt": {"bix": 368,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 24 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_25", "path": "Battery", "fmt": {"bix": 384,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 25 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_26", "path": "Battery", "fmt": {"bix": 400,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 26 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_27", "path": "Battery", "fmt": {"bix": 416,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 27 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_28", "path": "Battery", "fmt": {"bix": 432,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 28 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_29", "path": "Battery", "fmt": {"bix": 448,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 29 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_30", "path": "Battery", "fmt": {"bix": 464,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 30 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_31", "path": "Battery", "fmt": {"bix": 480,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 31 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_32", "path": "Battery", "fmt": {"bix": 496,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 32 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_33", "path": "Battery", "fmt": {"bix": 512,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 33 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_34", "path": "Battery", "fmt": {"bix": 528,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 34 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_35", "path": "Battery", "fmt": {"bix": 544,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 35 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_36", "path": "Battery", "fmt": {"bix": 560,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 36 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_37", "path": "Battery", "fmt": {"bix": 576,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 37 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_38", "path": "Battery", "fmt": {"bix": 592,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 38 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_39", "path": "Battery", "fmt": {"bix": 608,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 39 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_40", "path": "Battery", "fmt": {"bix": 624,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 40 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_41", "path": "Battery", "fmt": {"bix": 640,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 41 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_42", "path": "Battery", "fmt": {"bix": 656,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 42 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_43", "path": "Battery", "fmt": {"bix": 672,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 43 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_44", "path": "Battery", "fmt": {"bix": 688,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 44 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_45", "path": "Battery", "fmt": {"bix": 704,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 45 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_46", "path": "Battery", "fmt": {"bix": 720,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 46 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_47", "path": "Battery", "fmt": {"bix": 736,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 47 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_48", "path": "Battery", "fmt": {"bix": 752,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 48 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_49", "path": "Battery", "fmt": {"bix": 768,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 49 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_50", "path": "Battery", "fmt": {"bix": 784,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 50 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_51", "path": "Battery", "fmt": {"bix": 800,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 51 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_52", "path": "Battery", "fmt": {"bix": 816,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 52 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_53", "path": "Battery", "fmt": {"bix": 832,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 53 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_54", "path": "Battery", "fmt": {"bix": 848,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 54 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_55", "path": "Battery", "fmt": {"bix": 864,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 55 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_56", "path": "Battery", "fmt": {"bix": 880,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 56 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_57", "path": "Battery", "fmt": {"bix": 896,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 57 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_58", "path": "Battery", "fmt": {"bix": 912,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 58 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_59", "path": "Battery", "fmt": {"bix": 928,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 59 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_60", "path": "Battery", "fmt": {"bix": 944,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 60 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_61", "path": "Battery", "fmt": {"bix": 960,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 61 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_62", "path": "Battery", "fmt": {"bix": 976,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 62 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_63", "path": "Battery", "fmt": {"bix": 992,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 63 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_64", "path": "Battery", "fmt": {"bix": 1008, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 64 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_65", "path": "Battery", "fmt": {"bix": 1024, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 65 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_66", "path": "Battery", "fmt": {"bix": 1040, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 66 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_67", "path": "Battery", "fmt": {"bix": 1056, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 67 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_68", "path": "Battery", "fmt": {"bix": 1072, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 68 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_69", "path": "Battery", "fmt": {"bix": 1088, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 69 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_70", "path": "Battery", "fmt": {"bix": 1104, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 70 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_71", "path": "Battery", "fmt": {"bix": 1120, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 71 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_72", "path": "Battery", "fmt": {"bix": 1136, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 72 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_73", "path": "Battery", "fmt": {"bix": 1152, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 73 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_74", "path": "Battery", "fmt": {"bix": 1168, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 74 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_75", "path": "Battery", "fmt": {"bix": 1184, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 75 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_76", "path": "Battery", "fmt": {"bix": 1200, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 76 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_77", "path": "Battery", "fmt": {"bix": 1216, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 77 voltage"},
+    {"id": "HARDTOP_HVBAT_CELL_V_78", "path": "Battery", "fmt": {"bix": 1232, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 78 voltage"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E561"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1000, "min": -1000, "mul": -1, "div": 100, "sign": true, "unit": "amps" }, "name": "High voltage battery current"}
+  ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E5C7"}, "freq": 1,
   "signals": [
     {"id": "HARDTOP_HVBAT_SOH_V2", "path": "Battery", "fmt": {"bix": 24, "len": 8, "max": 100, "unit": "percent" }, "name": "HV battery health"}
@@ -82,6 +189,27 @@
     {"id": "MINI_12V_T", "path": "Electrical", "fmt": {           "len": 16, "max": 3276.7,  "min": -3276.8, "div": 10,                "sign": true,                     "unit": "celsius" }, "name": "12V battery temperature"},
     {"id": "MINI_12V_V", "path": "Electrical", "fmt": {"bix": 16, "len": 16, "max": 22.3837, "min": 6,       "div": 4000, "add": 6,                  "nullmax": 22.3837, "unit": "volts"   }, "name": "12V battery voltage",     "suggestedMetric": "starterBatteryVoltage"},
     {"id": "MINI_12V_A", "path": "Electrical", "fmt": {"bix": 32, "len": 16, "max": 5042.8,  "min": -200,    "div": 12.5, "add": -200,               "nullmax": 5042.8,  "unit": "amps"    }, "name": "12V battery current"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "40A9"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_BAT_CAP",          "path": "Battery", "fmt": {           "len": 8, "max": 255, "unit": "ampereHours" }, "name": "Battery capacity"},
+    {"id": "HARDTOP_ORIGINAL_BAT_CAP", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "ampereHours" }, "name": "Original battery capacity"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "40AD"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_BAT_ST_CHG_CURRENT",     "path": "Battery", "fmt": {            "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge current"},
+    {"id": "HARDTOP_BAT_ST_CHG_LAST_1",      "path": "Battery", "fmt": {"bix": 16,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge last-1"},
+    {"id": "HARDTOP_BAT_ST_CHG_LAST_2",      "path": "Battery", "fmt": {"bix": 32,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge last-2"},
+    {"id": "HARDTOP_BAT_ST_CHG_LAST_3",      "path": "Battery", "fmt": {"bix": 48,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge last-3"},
+    {"id": "HARDTOP_BAT_ST_CHG_LAST_4",      "path": "Battery", "fmt": {"bix": 64,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge last-4"},
+    {"id": "HARDTOP_BAT_ST_CHG_LAST_5",      "path": "Battery", "fmt": {"bix": 80,  "len": 8,  "max": 255,   "unit": "percent" }, "name": "Battery state of charge last-5"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_0_40",   "path": "Battery", "fmt": {"bix": 96,  "len": 16, "max": 65535, "unit": "percent" }, "name": "Battery time in state of charge 0-40%"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_40_60",  "path": "Battery", "fmt": {"bix": 112, "len": 16, "max": 65535, "unit": "percent" }, "name": "Battery time in state of charge 40-60%"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_60_70",  "path": "Battery", "fmt": {"bix": 128, "len": 16, "max": 65535, "unit": "percent" }, "name": "Battery time in state of charge 60-70%"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_70_80",  "path": "Battery", "fmt": {"bix": 144, "len": 16, "max": 65535, "unit": "percent" }, "name": "Battery time in state of charge 70-80%"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_80_90",  "path": "Battery", "fmt": {"bix": 160, "len": 16, "max": 65535, "unit": "scalar"  }, "name": "Battery time in state of charge 80-90%"},
+    {"id": "HARDTOP_BAT_TIME_ST_CHG_90_100", "path": "Battery", "fmt": {"bix": 176, "len": 16, "max": 65535, "unit": "scalar"  }, "name": "Battery time in state of charge 90-100%"},
+    {"id": "HARDTOP_BAT_TIME_INVALID_ST",    "path": "Battery", "fmt": {"bix": 192, "len": 16, "max": 65535, "unit": "percent" }, "name": "Battery time in invalid state of charge"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "40CB"}, "freq": 5,
   "signals": [
@@ -119,13 +247,33 @@
   "signals": [
     {"id": "HARDTOP_OIL_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil level"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4436"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_4436", "path": "Engine", "fmt": { "len": 16, "max": 65535, "nullmin": 0, "unit": "scalar" }, "name": "Absolute oil pressure"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4506"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_OIL_TEMP", "path": "Engine", "fmt": { "len": 8, "max": 200, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4650"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4807"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "480B"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_PEDAL_POS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 8192, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480C"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_LOAD_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1535, "mul": 3, "div": 128, "unit": "percent" }, "name": "Engine load, target"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A21"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_COOLANT_FILT", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, filtered"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A2D"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
@@ -163,6 +311,30 @@
   "signals": [
     {"id": "HARDTOP_VSS2", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "High resolution vehicle speed."}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B23"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count, cylinder 1"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B24"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_4B24", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 2"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B25"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_4B25", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 3"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B30"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_4B30", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 4"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B31"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_4B31", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 5"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4B32"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_4B32", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire counter 6"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4C5B"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "HARDTOP_EGT_CALC", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 1200, "div": 10, "unit": "celsius" }, "name": "Exhaust gas calculated temperature"}
@@ -175,6 +347,10 @@
   "signals": [
     {"id": "HARDTOP_ENG_HOURS", "path": "Trips", "fmt": { "len": 32, "max": 2147483647, "div": 2, "unit": "hours" }, "name": "Engine operating hours"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5640"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_LAMBDA_PROBE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 4096, "unit": "scalar" }, "name": "Actual lambda from probe"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56D7"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_FRP", "path": "Fuel", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "bars" }, "name": "Fuel rail pressure"}
@@ -182,6 +358,10 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57C3"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_OIL_TEMP_ALT", "path": "Engine", "fmt": { "len": 16, "max": 200, "div": 10, "unit": "celsius" }, "name": "Engine oil temperature, alternate", "suggestedMetric": "engineOilTemperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5805"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580F"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
@@ -191,6 +371,14 @@
   "signals": [
     {"id": "HARDTOP_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 191.25, "mul": 0.75, "unit": "percent" }, "name": "Engine load", "suggestedMetric": "engineLoad"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5816"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5822"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "582C"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_LAMBDA_2", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "nullmax": 15.99, "unit": "scalar" }, "name": "Lambda 2"}
@@ -198,6 +386,18 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "582F"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_CAT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Catalyst temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "583B"}, "freq": 15,
+  "signals": [
+    {"id": "HARDTOP_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5853"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_IBS_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Battery voltage (battery sensor)"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "586A"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "586F"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019], "from": 2024 },
   "signals": [
@@ -207,9 +407,29 @@
   "signals": [
     {"id": "HARDTOP_LAMBDA", "path": "Engine", "fmt": { "len": 16, "max": 16, "mul": 16, "div": 65535, "nullmax": 15.99, "unit": "scalar" }, "name": "Lambda"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5890"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_COOLANT_OUTLET", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -40, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine radiator outlet coolant temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5896"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_EGT_BEHIND_CAT", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature behind main catalyst"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58BA"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_CRANK_TQ", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "newtonMeters" }, "name": "Crank torque"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "58DB"}, "freq": 30,
+  "signals": [
+    {"id": "HARDTOP_MISFIRE_CNT_TOTAL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Emission-relevant misfires, all cylinders"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "58F3"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_LOW_SIDE_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Low side fuel pressure"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "59D4"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_IAT_PRE_THROTTLE", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 3, "div": 128, "add": -273, "sign": true, "unit": "celsius" }, "name": "Intake air temperature before throttle valve"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59FA"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
@@ -239,6 +459,13 @@
   "signals": [
     {"id": "MINI_CHG_PLUG_ST", "path": "Engine", "fmt": {          "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging plug state"},
     {"id": "MINI_CHG_CABLE_I", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "amps"   }, "name": "Charging cable current rating"}
+  ]},
+{ "hdr": "6F1", "rax": "614", "eax": "14", "fcm1": true, "dbg": true, "cmd": {"22": "DEF6"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_CHG_PILOT_ACT",  "path": "Engine", "fmt": {           "len": 8, "max": 1,   "unit": "offon"   }, "name": "Charging pilot signal active"},
+    {"id": "HARDTOP_CHG_PILOT_DUTY", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "percent" }, "name": "Charging pilot duty cycle"},
+    {"id": "HARDTOP_CHG_PILOT_I",    "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "amps"    }, "name": "Charging current the pilot signal allows"},
+    {"id": "HARDTOP_CHG_READY_V2",   "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 1,   "unit": "offon"   }, "name": "Ready to charge"}
   ]},
 { "hdr": "6F1", "rax": "614", "eax": "14", "fcm1": true, "dbg": true, "cmd": {"22": "DEF7"}, "freq": 5,
   "signals": [
@@ -281,9 +508,25 @@
     {"id": "MINI_OBC_AC_I_2", "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 6553,              "div": 10,                "unit": "amps" }, "name": "Charger AC current, phase 2"},
     {"id": "MINI_OBC_AC_I_3", "path": "Engine", "fmt": {"bix": 96, "len": 16, "max": 6553,              "div": 10,                "unit": "amps" }, "name": "Charger AC current, phase 3"}
   ]},
+{ "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"21": "05"}, "freq": 0.25,
+  "signals": [
+    {"id": "HARDTOP_TURBINE_SPD", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "AT turbine speed"}
+  ]},
+{ "hdr": "6F1", "rax": "618", "eax": "18", "dbg": true, "cmd": {"21": "07"}, "freq": 0.25,
+  "signals": [
+    {"id": "HARDTOP_AVG_WHEELS_SPD", "path": "Tires", "fmt": { "len": 8, "max": 510, "mul": 2, "unit": "kilometersPerHour" }, "name": "Average wheel speed"}
+  ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"21": "0A"}, "freq": 1,
   "signals": [
     {"id": "HARDTOP_ATF_T", "path": "Engine", "fmt": { "len": 8, "max": 200, "min": -55, "add": -55, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "6F1", "rax": "618", "eax": "18", "dbg": true, "cmd": {"21": "0B"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_CLU_LOCK_UP", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Clutch lock-up speed"}
+  ]},
+{ "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"22": "442F"}, "freq": 0.25,
+  "signals": [
+    {"id": "HARDTOP_ENG_TQ_6F1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"22": "DA12"}, "freq": 30,
   "signals": [
@@ -414,6 +657,10 @@
     {"id": "HARDTOP_RL_VSS", "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
     {"id": "HARDTOP_RR_VSS", "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "dbg": true, "cmd": {"22": "DBE5"}, "freq": 0.25,
+  "signals": [
+    {"id": "HARDTOP_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "bars" }, "name": "Brake pressure"}
+  ]},
 { "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC98"}, "freq": 15, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "HARDTOP_TPMS_POS_FL", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                                                         "unit": "scalar"  },               "name": "Front left tire sensor position", "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
@@ -446,9 +693,23 @@
     {"id": "HARDTOP_TP_SET_RR",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                         "name": "Rear right tire pressure, set point"},
     {"id": "HARDTOP_TPMS_BAT_RR", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                         "name": "Rear right tire sensor battery life, months"}
   ]},
+{ "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "dbg": true, "cmd": {"22": "DB57"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_B_MODE", "path": "Transmission", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "offon" }, "name": "B mode, strong regeneration", "description": "Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging. Layout and readings from the iX1."}
+  ]},
 { "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "cmd": {"22": "DB99"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "MINI_STEER_TQ", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "newtonMeters" }, "name": "Steering torque"}
+  ]},
+{ "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "dbg": true, "cmd": {"22": "E5B0"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_GEAR_SHIFT_3A", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1.", "fmt": {"len": 8, "map": {
+          "5": { "description": "Drive",   "value": "DRIVE" },
+          "6": { "description": "Neutral", "value": "NEUTRAL" },
+          "7": { "description": "Reverse", "value": "REVERSE" },
+          "8": { "description": "Park",    "value": "PARK" }
+        }}
+    }
   ]},
 { "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "1700"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
@@ -457,6 +718,11 @@
 { "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "D130"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "MINI_PARK_BRAKE", "path": "Control", "fmt": { "len": 8, "max": 1, "unit": "offon" }, "name": "Parking brake applied"}
+  ]},
+{ "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "dbg": true, "cmd": {"22": "D906"}, "freq": 1,
+  "signals": [
+    {"id": "HARDTOP_AC_COMP_STAT", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "scalar"  }, "name": "Air conditioning compressor status"},
+    {"id": "HARDTOP_AC_COMP_PWM",  "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "percent" }, "name": "Air conditioning compressor PWM"}
   ]},
 { "hdr": "6F1", "rax": "656", "eax": "56", "fcm1": true, "cmd": {"22": "DCDD"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
@@ -519,6 +785,14 @@
   "signals": [
     {"id": "HARDTOP_GEAR_6F1", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
   ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D107"}, "freq": 0.25,
+  "signals": [
+    {"id": "HARDTOP_VSS_63", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "description": "Speedometer vehicle speed Layout and readings from the iX1."}
+  ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D112"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_AAT_63", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
+  ]},
 { "hdr": "6F1", "rax": "678", "eax": "78", "fcm1": true, "cmd": {"22": "D85C"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "MINI_CABIN_T", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "celsius" }, "name": "Cabin temperature"}
@@ -543,6 +817,10 @@
 { "hdr": "6F1", "rax": "678", "eax": "78", "fcm1": true, "cmd": {"22": "D931"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2021], "from": 2024 },
   "signals": [
     {"id": "MINI_HVAC_RECIRC", "path": "Engine", "fmt": { "len": 8, "max": 1, "unit": "offon" }, "name": "Recirculation"}
+  ]},
+{ "hdr": "6F1", "rax": "678", "eax": "78", "fcm1": true, "dbg": true, "cmd": {"22": "D96B"}, "freq": 5,
+  "signals": [
+    {"id": "HARDTOP_IHX_AAT", "path": "Engine", "fmt": { "len": 16, "max": 16343, "min": -16424, "div": 2, "add": -40, "sign": true, "unit": "celsius" }, "name": "Outside temperature, climate control"}
   ]}
 ]
 }
