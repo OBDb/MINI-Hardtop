@@ -4,8 +4,8 @@ test_cases:
     HARDTOP_LAMBDA_PROBE: 0
   response: 612F1056256400000
 - expected_values:
-    HARDTOP_LAMBDA_PROBE: 0.9978
-  response: 612F1056256400FF7
+    HARDTOP_LAMBDA_PROBE: 0.99854
+  response: 612F1056256400FFA
 - expected_values:
     HARDTOP_LAMBDA_PROBE: 1.79639
   response: 612F1056256401CBE

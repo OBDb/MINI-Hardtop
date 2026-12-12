@@ -4,5 +4,5 @@ test_cases:
     HARDTOP_COOLANT_OUTLET: 4.5
   response: 612F10462589046
 - expected_values:
-    HARDTOP_COOLANT_OUTLET: 26.25
-  response: 612F10462589063
+    HARDTOP_COOLANT_OUTLET: 27
+  response: 612F10462589064

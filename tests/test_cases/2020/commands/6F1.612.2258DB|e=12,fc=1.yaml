@@ -10,5 +10,8 @@ test_cases:
     HARDTOP_MISFIRE_CNT_TOTAL: 2
   response: 612F1056258DB0002
 - expected_values:
+    HARDTOP_MISFIRE_CNT_TOTAL: 3
+  response: 612F1056258DB0003
+- expected_values:
     HARDTOP_MISFIRE_CNT_TOTAL: 4
   response: 612F1056258DB0004

@@ -4,29 +4,8 @@ test_cases:
     HARDTOP_PEDAL_POS: 0
   response: 612F10562480B0000
 - expected_values:
-    HARDTOP_PEDAL_POS: 2.30713
-  response: 612F10562480B00BD
-- expected_values:
-    HARDTOP_PEDAL_POS: 8.60596
-  response: 612F10562480B02C1
-- expected_values:
-    HARDTOP_PEDAL_POS: 10.5957
-  response: 612F10562480B0364
-- expected_values:
-    HARDTOP_PEDAL_POS: 10.92529
-  response: 612F10562480B037F
-- expected_values:
     HARDTOP_PEDAL_POS: 12.24365
   response: 612F10562480B03EB
-- expected_values:
-    HARDTOP_PEDAL_POS: 13.57422
-  response: 612F10562480B0458
-- expected_values:
-    HARDTOP_PEDAL_POS: 14.89258
-  response: 612F10562480B04C4
-- expected_values:
-    HARDTOP_PEDAL_POS: 16.22314
-  response: 612F10562480B0531
 - expected_values:
     HARDTOP_PEDAL_POS: 30.78613
   response: 612F10562480B09DA

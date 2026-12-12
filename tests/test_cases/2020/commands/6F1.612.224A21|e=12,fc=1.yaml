@@ -4,5 +4,8 @@ test_cases:
     HARDTOP_COOLANT_FILT: 33.35
   response: 612F105624A210BF9
 - expected_values:
-    HARDTOP_COOLANT_FILT: 60.55
-  response: 612F105624A210D09
+    HARDTOP_COOLANT_FILT: 85.15
+  response: 612F105624A210DFF
+- expected_values:
+    HARDTOP_COOLANT_FILT: 85.25
+  response: 612F105624A210E00
