@@ -3,5 +3,20 @@ test_cases:
 - expected_values:
     HARDTOP_B_MODE: 0
   response: |-
+    630F1100A62DB570000
+    630F121013B000103FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F121026B000403FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F12189E8000003FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
     630F1100A62DB57FFFF
     630F121FF9F000003FF
