@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     HARDTOP_MISFIRE_CNT_4B30: 2
   response: 612F105624B300002
+- expected_values:
+    HARDTOP_MISFIRE_CNT_4B30: 3
+  response: 612F105624B300003

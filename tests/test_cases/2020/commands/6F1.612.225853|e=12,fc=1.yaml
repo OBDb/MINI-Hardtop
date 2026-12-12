@@ -7,8 +7,8 @@ test_cases:
     HARDTOP_IBS_VOLTAGE: 12.307
   response: 612F1056258533013
 - expected_values:
-    HARDTOP_IBS_VOLTAGE: 13.272
-  response: 612F10562585333D8
+    HARDTOP_IBS_VOLTAGE: 14.83
+  response: 612F10562585339EE
 - expected_values:
     HARDTOP_IBS_VOLTAGE: 14.898
   response: 612F1056258533A32

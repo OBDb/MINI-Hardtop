@@ -4,6 +4,12 @@ test_cases:
     HARDTOP_LAMBDA_SETPOINT: 0.8999
   response: 612F1056258160E66
 - expected_values:
+    HARDTOP_LAMBDA_SETPOINT: 0.90454
+  response: 612F1056258160E79
+- expected_values:
+    HARDTOP_LAMBDA_SETPOINT: 0.9834
+  response: 612F1056258160FBC
+- expected_values:
     HARDTOP_LAMBDA_SETPOINT: 1
   response: 612F1056258161000
 - expected_values:

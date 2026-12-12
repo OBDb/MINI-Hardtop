@@ -4,6 +4,16 @@ test_cases:
     HARDTOP_B_MODE: 0
   response: |-
     630F1100A62DB570000
+    630F1210055000003FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F121005A000003FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
     630F12100B3000103FF
 - expected_values:
     HARDTOP_B_MODE: 1
@@ -15,6 +25,16 @@ test_cases:
   response: |-
     630F1100A62DB570000
     630F12103C0000003FF
+- expected_values:
+    HARDTOP_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F12105EB000503FF
+- expected_values:
+    HARDTOP_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121EE96FEC103FF
 - expected_values:
     HARDTOP_B_MODE: 1
   response: |-

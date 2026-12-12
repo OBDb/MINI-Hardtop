@@ -1,8 +1,8 @@
 command_id: 6F1.612.22586A|e=12,fc=1
 test_cases:
 - expected_values:
-    HARDTOP_BATTERY_V: 12.18
-  response: 612F10562586A0261
+    HARDTOP_BATTERY_V: 12.14
+  response: 612F10562586A025F
 - expected_values:
-    HARDTOP_BATTERY_V: 14.9
-  response: 612F10562586A02E9
+    HARDTOP_BATTERY_V: 14.94
+  response: 612F10562586A02EB

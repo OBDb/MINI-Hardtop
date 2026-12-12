@@ -4,5 +4,5 @@ test_cases:
     HARDTOP_4650: 7.5
   response: 612F1046246504A
 - expected_values:
-    HARDTOP_4650: 33
-  response: 612F1046246506C
+    HARDTOP_4650: 57.75
+  response: 612F1046246508D

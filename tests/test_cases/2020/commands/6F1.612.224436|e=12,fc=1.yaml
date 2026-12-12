@@ -4,11 +4,11 @@ test_cases:
     HARDTOP_4436: 995
   response: 612F10562443603E3
 - expected_values:
-    HARDTOP_4436: 1010
-  response: 612F10562443603F2
+    HARDTOP_4436: 1267
+  response: 612F10562443604F3
 - expected_values:
-    HARDTOP_4436: 2351
-  response: 612F105624436092F
+    HARDTOP_4436: 2565
+  response: 612F1056244360A05
 - expected_values:
     HARDTOP_4436: 3944
   response: 612F1056244360F68

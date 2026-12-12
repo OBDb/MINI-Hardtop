@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     HARDTOP_FUEL_TANK2: 2
   response: 612F10462583B02
+- expected_values:
+    HARDTOP_FUEL_TANK2: 21
+  response: 612F10462583B15
+- expected_values:
+    HARDTOP_FUEL_TANK2: 35
+  response: 612F10462583B23
+- expected_values:
+    HARDTOP_FUEL_TANK2: 43
+  response: 612F10462583B2B
+- expected_values:
+    HARDTOP_FUEL_TANK2: 44
+  response: 612F10462583B2C
