@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     HARDTOP_LAMBDA_SETPOINT: 1.03345
   response: 612F1056258161089
+- expected_values:
+    HARDTOP_LAMBDA_SETPOINT: 2
+  response: 612F105625816FFFF

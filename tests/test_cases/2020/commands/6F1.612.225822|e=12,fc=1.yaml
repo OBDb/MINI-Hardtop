@@ -4,5 +4,5 @@ test_cases:
     HARDTOP_OIL_TEMP_V2: 11
   response: 612F10462582247
 - expected_values:
-    HARDTOP_OIL_TEMP_V2: 48
-  response: 612F1046258226C
+    HARDTOP_OIL_TEMP_V2: 53
+  response: 612F10462582271

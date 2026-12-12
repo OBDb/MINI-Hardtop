@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     HARDTOP_ECT_DME: 58.45
   response: 612F1056258050CF4
+- expected_values:
+    HARDTOP_ECT_DME: 61.05
+  response: 612F1056258050D0E
