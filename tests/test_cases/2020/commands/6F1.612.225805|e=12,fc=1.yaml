@@ -1,0 +1,8 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_ECT_DME: 35.45
+  response: 612F1056258050C0E
+- expected_values:
+    HARDTOP_ECT_DME: 58.45
+  response: 612F1056258050CF4

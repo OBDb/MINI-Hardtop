@@ -1,0 +1,14 @@
+command_id: 6F1.640.22D906|e=40,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_AC_COMP_PWM: 38
+    HARDTOP_AC_COMP_STAT: 1
+  response: 640F10662D906000126
+- expected_values:
+    HARDTOP_AC_COMP_PWM: 43
+    HARDTOP_AC_COMP_STAT: 1
+  response: 640F10662D90600012B
+- expected_values:
+    HARDTOP_AC_COMP_PWM: 50
+    HARDTOP_AC_COMP_STAT: 1
+  response: 640F10662D906000132
