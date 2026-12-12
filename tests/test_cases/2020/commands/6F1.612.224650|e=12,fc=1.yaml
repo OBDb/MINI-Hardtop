@@ -1,0 +1,29 @@
+command_id: 6F1.612.224650|e=12,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_4650: 7.5
+  response: 612F1046246504A
+- expected_values:
+    HARDTOP_4650: 9
+  response: 612F1046246504C
+- expected_values:
+    HARDTOP_4650: 12
+  response: 612F10462465050
+- expected_values:
+    HARDTOP_4650: 12.75
+  response: 612F10462465051
+- expected_values:
+    HARDTOP_4650: 16.5
+  response: 612F10462465056
+- expected_values:
+    HARDTOP_4650: 18
+  response: 612F10462465058
+- expected_values:
+    HARDTOP_4650: 18.75
+  response: 612F10462465059
+- expected_values:
+    HARDTOP_4650: 21
+  response: 612F1046246505C
+- expected_values:
+    HARDTOP_4650: 24
+  response: 612F10462465060

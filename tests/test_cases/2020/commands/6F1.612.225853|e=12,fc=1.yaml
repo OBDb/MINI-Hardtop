@@ -1,0 +1,11 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_IBS_VOLTAGE: 12.675
+  response: 612F1056258533183
+- expected_values:
+    HARDTOP_IBS_VOLTAGE: 14.623
+  response: 612F105625853391F
+- expected_values:
+    HARDTOP_IBS_VOLTAGE: 14.898
+  response: 612F1056258533A32

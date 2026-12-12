@@ -1,0 +1,8 @@
+command_id: 6F1.612.225890|e=12,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_COOLANT_OUTLET: 4.5
+  response: 612F10462589046
+- expected_values:
+    HARDTOP_COOLANT_OUTLET: 19.5
+  response: 612F1046258905A

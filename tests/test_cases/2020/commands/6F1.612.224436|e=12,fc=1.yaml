@@ -1,0 +1,11 @@
+command_id: 6F1.612.224436|e=12,fc=1
+test_cases:
+- expected_values:
+    HARDTOP_4436: 1010
+  response: 612F10562443603F2
+- expected_values:
+    HARDTOP_4436: 2351
+  response: 612F105624436092F
+- expected_values:
+    HARDTOP_4436: 3944
+  response: 612F1056244360F68
