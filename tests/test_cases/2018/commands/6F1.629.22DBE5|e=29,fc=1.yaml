@@ -1,6 +1,18 @@
 command_id: 6F1.629.22DBE5|e=29,fc=1
 test_cases:
 - expected_values:
+    HARDTOP_BRAKE_P: 0.8
+  response: |-
+    629F1100F62DBE50008
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    HARDTOP_BRAKE_P: 1.5
+  response: |-
+    629F1100F62DBE5000F
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
     HARDTOP_BRAKE_P: 3.2
   response: |-
     629F1100F62DBE50020
@@ -10,6 +22,18 @@ test_cases:
     HARDTOP_BRAKE_P: 8.7
   response: |-
     629F1100F62DBE50057
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    HARDTOP_BRAKE_P: 10.7
+  response: |-
+    629F1100F62DBE5006B
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    HARDTOP_BRAKE_P: 21.6
+  response: |-
+    629F1100F62DBE500D8
     629F121000000000000
     629F12200000000FFFF
 - expected_values:
