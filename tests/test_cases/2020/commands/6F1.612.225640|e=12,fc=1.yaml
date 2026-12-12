@@ -1,14 +1,11 @@
 command_id: 6F1.612.225640|e=12,fc=1
 test_cases:
 - expected_values:
-    HARDTOP_LAMBDA_PROBE: 0.89429
-  response: 612F1056256400E4F
+    HARDTOP_LAMBDA_PROBE: 0
+  response: 612F1056256400000
 - expected_values:
-    HARDTOP_LAMBDA_PROBE: 0.99683
-  response: 612F1056256400FF3
+    HARDTOP_LAMBDA_PROBE: 0.9978
+  response: 612F1056256400FF7
 - expected_values:
-    HARDTOP_LAMBDA_PROBE: 1.00659
-  response: 612F105625640101B
-- expected_values:
-    HARDTOP_LAMBDA_PROBE: 1.36743
-  response: 612F10562564015E1
+    HARDTOP_LAMBDA_PROBE: 1.79639
+  response: 612F1056256401CBE

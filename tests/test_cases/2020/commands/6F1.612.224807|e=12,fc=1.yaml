@@ -1,14 +1,11 @@
 command_id: 6F1.612.224807|e=12,fc=1
 test_cases:
 - expected_values:
-    HARDTOP_RPM: 798.5
-  response: 612F105624807063D
+    HARDTOP_RPM: 0
+  response: 612F1056248070000
 - expected_values:
     HARDTOP_RPM: 1533
   response: 612F1056248070BFA
-- expected_values:
-    HARDTOP_RPM: 1538.5
-  response: 612F1056248070C05
 - expected_values:
     HARDTOP_RPM: 2054
   response: 612F105624807100C

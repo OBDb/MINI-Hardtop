@@ -1,5 +1,8 @@
 command_id: 6F1.612.22583B|e=12,fc=1
 test_cases:
 - expected_values:
+    HARDTOP_FUEL_TANK2: 1
+  response: 612F10462583B01
+- expected_values:
     HARDTOP_FUEL_TANK2: 2
   response: 612F10462583B02
