@@ -1,0 +1,29 @@
+command_id: 6F1.612.225817|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170AC9
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170ACC
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170ACE
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170AD1
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170AD3
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170AD6
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170AD8
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170ADB
+- expected_values:
+    HARDTOP_AAT_12: -40.5
+  response: 612F1056258170ADD

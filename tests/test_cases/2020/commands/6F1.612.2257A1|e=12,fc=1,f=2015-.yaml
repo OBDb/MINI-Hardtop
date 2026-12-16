@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257A1|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TGT_AIR_MASS_FLOW: 0.9
+  response: 612F1056257A10009
+- expected_values:
+    HARDTOP_TGT_AIR_MASS_FLOW: 51.7
+  response: 612F1056257A10205
+- expected_values:
+    HARDTOP_TGT_AIR_MASS_FLOW: 73.1
+  response: 612F1056257A102DB
+- expected_values:
+    HARDTOP_TGT_AIR_MASS_FLOW: 133.6
+  response: 612F1056257A10538

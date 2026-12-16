@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DC|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_EMISSIONS_RELATED_0_1000: 928
+  response: 612F1056258DC03A0
+- expected_values:
+    HARDTOP_EMISSIONS_RELATED_0_1000: 1101
+  response: 612F1056258DC044D
+- expected_values:
+    HARDTOP_EMISSIONS_RELATED_0_1000: 1861
+  response: 612F1056258DC0745

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_DIST_STARTING: 58.98
+  response: 612F10562460E9B41
+- expected_values:
+    HARDTOP_DIST_STARTING: 59.716
+  response: 612F10562460E9BF9
+- expected_values:
+    HARDTOP_DIST_STARTING: 59.744
+  response: 612F10562460E9C00

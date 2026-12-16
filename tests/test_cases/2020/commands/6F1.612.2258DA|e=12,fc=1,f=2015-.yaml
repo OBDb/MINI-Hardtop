@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_COORDINATED_TQ: 0
+  response: 612F1056258DA0000
+- expected_values:
+    HARDTOP_COORDINATED_TQ: 24.99542
+  response: 612F1056258DA3FFD
+- expected_values:
+    HARDTOP_COORDINATED_TQ: 29.3396
+  response: 612F1056258DA4B1C

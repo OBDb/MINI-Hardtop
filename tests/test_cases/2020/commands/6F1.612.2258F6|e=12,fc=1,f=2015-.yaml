@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TGT_V_VVT_POS: 0.3
+  response: 612F1056258F60180
+- expected_values:
+    HARDTOP_TGT_V_VVT_POS: 1.78984
+  response: 612F1056258F608F3
+- expected_values:
+    HARDTOP_TGT_V_VVT_POS: 8.40156
+  response: 612F1056258F62A02
+- expected_values:
+    HARDTOP_TGT_V_VVT_POS: -0.15234
+  response: 612F1056258F6FF3D

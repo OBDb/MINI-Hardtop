@@ -1,0 +1,20 @@
+command_id: 6F1.612.224AF6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.57611
+  response: 612F105624AF64BB7
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.57764
+  response: 612F105624AF64BB8
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.57916
+  response: 612F105624AF64BB9
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.58069
+  response: 612F105624AF64BBA
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.58221
+  response: 612F105624AF64BBB
+- expected_values:
+    HARDTOP_GEARBOX_T_80_109: 29.58374
+  response: 612F105624AF64BBC

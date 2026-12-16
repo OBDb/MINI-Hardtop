@@ -1,0 +1,23 @@
+command_id: 6F1.612.22584A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 4102
+  response: 612F10562584A1006
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 4230
+  response: 612F10562584A1086
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 5254
+  response: 612F10562584A1486
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 6150
+  response: 612F10562584A1806
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 6182
+  response: 612F10562584A1826
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 7174
+  response: 612F10562584A1C06
+- expected_values:
+    HARDTOP_CURRENT_STAT_ELEC: 7302
+  response: 612F10562584A1C86

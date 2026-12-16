@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TGT_ANG_EXH_CAM: 0
+  response: 612F10562581D0000
+- expected_values:
+    HARDTOP_TGT_ANG_EXH_CAM: 9.89062
+  response: 612F10562581D04F2
+- expected_values:
+    HARDTOP_TGT_ANG_EXH_CAM: 14.27344
+  response: 612F10562581D0723

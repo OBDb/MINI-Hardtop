@@ -1,0 +1,11 @@
+command_id: 6F1.612.224606|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_BAT_CURRENT: -10.32
+  response: 612F1056246060943
+- expected_values:
+    HARDTOP_BAT_CURRENT: -0.64
+  response: 612F10562460609BC
+- expected_values:
+    HARDTOP_BAT_CURRENT: 6.24
+  response: 612F1056246060A12

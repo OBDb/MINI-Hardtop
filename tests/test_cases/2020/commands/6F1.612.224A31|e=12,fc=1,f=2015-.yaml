@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A31|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_UNEVEN_RUNNING_CYL_2: 0.0071
+  response: 612F105624A310001
+- expected_values:
+    HARDTOP_UNEVEN_RUNNING_CYL_2: 3.62329
+  response: 612F105624A3101FE
+- expected_values:
+    HARDTOP_UNEVEN_RUNNING_CYL_2: -1.79033
+  response: 612F105624A31FF04

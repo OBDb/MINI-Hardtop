@@ -1,0 +1,20 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 0
+  response: 612F1056258230000
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 9
+  response: 612F1056258230009
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 38
+  response: 612F1056258230026
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 95
+  response: 612F105625823005F
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 727
+  response: 612F10562582302D7
+- expected_values:
+    HARDTOP_SHUTDOWN_TIME: 43746
+  response: 612F105625823AAE2

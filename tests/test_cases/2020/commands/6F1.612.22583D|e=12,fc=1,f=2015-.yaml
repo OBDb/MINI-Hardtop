@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_OP_HOURS_CNT: 161946
+  response: 612F10562583D696F
+- expected_values:
+    HARDTOP_OP_HOURS_CNT: 161958
+  response: 612F10562583D6971
+- expected_values:
+    HARDTOP_OP_HOURS_CNT: 161982
+  response: 612F10562583D6975

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_MACHINE_TGT_V: 10.6
+  response: 612F1056258982968
+- expected_values:
+    HARDTOP_MACHINE_TGT_V: 14.8
+  response: 612F10562589839D0
+- expected_values:
+    HARDTOP_MACHINE_TGT_V: 14.9
+  response: 612F1056258983A34
+- expected_values:
+    HARDTOP_MACHINE_TGT_V: 15
+  response: 612F1056258983A98

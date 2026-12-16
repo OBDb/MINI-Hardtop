@@ -1,0 +1,26 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 0
+  response: 612F10562582B0000
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 0.24567
+  response: 612F10562582B00A1
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 0.40894
+  response: 612F10562582B010C
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 0.5722
+  response: 612F10562582B0177
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 1.5564
+  response: 612F10562582B03FC
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 2.54059
+  response: 612F10562582B0681
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 2.62146
+  response: 612F10562582B06B6
+- expected_values:
+    HARDTOP_TQ_CONS_CONV_VIA_CAN: 6.55518
+  response: 612F10562582B10C8

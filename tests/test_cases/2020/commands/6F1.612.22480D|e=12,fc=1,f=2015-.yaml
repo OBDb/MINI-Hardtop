@@ -1,0 +1,11 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_ROAD_SLOPE: -3.65
+  response: 612F10562480D04B7
+- expected_values:
+    HARDTOP_ROAD_SLOPE: -0.05
+  response: 612F10562480D04FF
+- expected_values:
+    HARDTOP_ROAD_SLOPE: 0.05
+  response: 612F10562480D0501

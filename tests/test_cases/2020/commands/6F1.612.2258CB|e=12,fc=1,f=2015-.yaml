@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258CB|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TOT_THERMAL_LOAD_VVT: 0
+  response: 612F1056258CB0000
+- expected_values:
+    HARDTOP_TOT_THERMAL_LOAD_VVT: 1
+  response: 612F1056258CB0001
+- expected_values:
+    HARDTOP_TOT_THERMAL_LOAD_VVT: 30
+  response: 612F1056258CB001E
+- expected_values:
+    HARDTOP_TOT_THERMAL_LOAD_VVT: 37
+  response: 612F1056258CB0025

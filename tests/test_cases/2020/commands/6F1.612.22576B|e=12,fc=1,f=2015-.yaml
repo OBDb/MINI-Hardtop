@@ -1,0 +1,11 @@
+command_id: 6F1.612.22576B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_RAW_POS_LO_MECH_STOP: 0.91992
+  response: 612F10562576B03AE
+- expected_values:
+    HARDTOP_RAW_POS_LO_MECH_STOP: 0.98633
+  response: 612F10562576B03F2
+- expected_values:
+    HARDTOP_RAW_POS_LO_MECH_STOP: 1.05273
+  response: 612F10562576B0436

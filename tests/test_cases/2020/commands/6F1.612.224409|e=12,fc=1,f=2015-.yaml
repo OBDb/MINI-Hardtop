@@ -1,0 +1,11 @@
+command_id: 6F1.612.224409|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_UNFILTERED_OIL_LEVEL: 9.375
+  response: 612F105624409200B
+- expected_values:
+    HARDTOP_UNFILTERED_OIL_LEVEL: 12.89062
+  response: 612F1056244092CEB
+- expected_values:
+    HARDTOP_UNFILTERED_OIL_LEVEL: 19.92188
+  response: 612F1056244094417

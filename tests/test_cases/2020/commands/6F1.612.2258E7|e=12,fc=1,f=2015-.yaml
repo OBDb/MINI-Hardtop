@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258E7|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_FILTERED_SPARK_3: 0.968
+  response: 612F1056258E703C8
+- expected_values:
+    HARDTOP_FILTERED_SPARK_3: 2.051
+  response: 612F1056258E70803
+- expected_values:
+    HARDTOP_FILTERED_SPARK_3: 3.327
+  response: 612F1056258E70CFF
+- expected_values:
+    HARDTOP_FILTERED_SPARK_3: 4.182
+  response: 612F1056258E71056

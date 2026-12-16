@@ -1,0 +1,14 @@
+command_id: 6F1.612.224507|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_EXH_CAM_FLANK_ANG: 87.6
+  response: 612F105624507036C
+- expected_values:
+    HARDTOP_EXH_CAM_FLANK_ANG: 1740.6
+  response: 612F10562450743FE
+- expected_values:
+    HARDTOP_EXH_CAM_FLANK_ANG: 1740.8
+  response: 612F1056245074400
+- expected_values:
+    HARDTOP_EXH_CAM_FLANK_ANG: 2715.1
+  response: 612F1056245076A0F

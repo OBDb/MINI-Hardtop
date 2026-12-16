@@ -1,0 +1,11 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_EFFECTIVE_ENG_POWER: 0
+  response: 612F1056245200000
+- expected_values:
+    HARDTOP_EFFECTIVE_ENG_POWER: 35.0647
+  response: 612F10562452008FA
+- expected_values:
+    HARDTOP_EFFECTIVE_ENG_POWER: 60.9436
+  response: 612F1056245200F9A

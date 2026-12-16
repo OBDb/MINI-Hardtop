@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DE|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_V_P_SENS_BEFORE: 1.05469
+  response: 612F1056258DE00D8
+- expected_values:
+    HARDTOP_V_P_SENS_BEFORE: 1.23535
+  response: 612F1056258DE00FD
+- expected_values:
+    HARDTOP_V_P_SENS_BEFORE: 1.26953
+  response: 612F1056258DE0104

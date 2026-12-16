@@ -1,0 +1,14 @@
+command_id: 6F1.612.22592E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_ENG_STOP_POS: 457.49268
+  response: 612F10562592E5155
+- expected_values:
+    HARDTOP_ENG_STOP_POS: 529.49707
+  response: 612F10562592E5E22
+- expected_values:
+    HARDTOP_ENG_STOP_POS: 685.50293
+  response: 612F10562592E79DE
+- expected_values:
+    HARDTOP_ENG_STOP_POS: 709.49707
+  response: 612F10562592E7E22

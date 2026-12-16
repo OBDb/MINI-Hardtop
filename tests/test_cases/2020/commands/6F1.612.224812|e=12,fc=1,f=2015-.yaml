@@ -1,0 +1,11 @@
+command_id: 6F1.612.224812|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_VEH_LATERAL_ACCEL: 0
+  response: 612F1056248120000
+- expected_values:
+    HARDTOP_VEH_LATERAL_ACCEL: 0.35781
+  response: 612F10562481200E5
+- expected_values:
+    HARDTOP_VEH_LATERAL_ACCEL: -0.32344
+  response: 612F105624812FF31

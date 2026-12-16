@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_BOOST_P_RAW: 98.53125
+  response: 612F1056258DD3144
+- expected_values:
+    HARDTOP_BOOST_P_RAW: 102.08594
+  response: 612F1056258DD330B
+- expected_values:
+    HARDTOP_BOOST_P_RAW: 103.97656
+  response: 612F1056258DD33FD
+- expected_values:
+    HARDTOP_BOOST_P_RAW: 128.36719
+  response: 612F1056258DD402F

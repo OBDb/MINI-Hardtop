@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257A4|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TOT_NUM_STARTS_LAST: 16471
+  response: |-
+    612F110076257A40000
+    612F1214057FFFFFFFF
+- expected_values:
+    HARDTOP_TOT_NUM_STARTS_LAST: 16472
+  response: |-
+    612F110076257A40000
+    612F1214058FFFFFFFF
+- expected_values:
+    HARDTOP_TOT_NUM_STARTS_LAST: 16473
+  response: |-
+    612F110076257A40000
+    612F1214059FFFFFFFF

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258A2|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_ACT_VVT_ECCENTRIC: 6.8
+  response: 612F1056258A20044
+- expected_values:
+    HARDTOP_ACT_VVT_ECCENTRIC: 127.6
+  response: 612F1056258A204FC
+- expected_values:
+    HARDTOP_ACT_VVT_ECCENTRIC: 128.3
+  response: 612F1056258A20503
+- expected_values:
+    HARDTOP_ACT_VVT_ECCENTRIC: 253.4
+  response: 612F1056258A209E6

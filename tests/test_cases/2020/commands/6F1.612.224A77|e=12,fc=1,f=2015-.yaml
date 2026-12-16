@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A77|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_OUTPUT_DUTY_TANK: 0
+  response: 612F105624A770000
+- expected_values:
+    HARDTOP_OUTPUT_DUTY_TANK: 72.25647
+  response: 612F105624A77B8FA
+- expected_values:
+    HARDTOP_OUTPUT_DUTY_TANK: 79.79889
+  response: 612F105624A77CC49

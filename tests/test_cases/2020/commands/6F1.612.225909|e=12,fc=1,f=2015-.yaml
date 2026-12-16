@@ -1,0 +1,8 @@
+command_id: 6F1.612.225909|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_MIN_FROZEN_SUP_V: 12.8
+  response: 612F10462590980
+- expected_values:
+    HARDTOP_MIN_FROZEN_SUP_V: 14.6
+  response: 612F10462590992

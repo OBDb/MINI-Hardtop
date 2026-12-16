@@ -1,0 +1,8 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_FUEL_TANK_LEVEL: 16
+  response: 612F10462594A20
+- expected_values:
+    HARDTOP_FUEL_TANK_LEVEL: 42
+  response: 612F10462594A54

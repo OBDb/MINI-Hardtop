@@ -1,0 +1,20 @@
+command_id: 6F1.612.22583A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_IAT_START: 5.25
+  response: 612F10462583A47
+- expected_values:
+    HARDTOP_IAT_START: 6.75
+  response: 612F10462583A49
+- expected_values:
+    HARDTOP_IAT_START: 15.75
+  response: 612F10462583A55
+- expected_values:
+    HARDTOP_IAT_START: 21.75
+  response: 612F10462583A5D
+- expected_values:
+    HARDTOP_IAT_START: 28.5
+  response: 612F10462583A66
+- expected_values:
+    HARDTOP_IAT_START: 39
+  response: 612F10462583A74

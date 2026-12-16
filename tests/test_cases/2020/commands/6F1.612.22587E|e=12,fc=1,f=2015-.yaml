@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_ENG_T_REFERENCE: -39.75
+  response: 612F10562587E0B8C
+- expected_values:
+    HARDTOP_ENG_T_REFERENCE: -39
+  response: 612F10562587E0CFB
+- expected_values:
+    HARDTOP_ENG_T_REFERENCE: -38.25
+  response: 612F10562587E0D03

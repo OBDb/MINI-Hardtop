@@ -1,0 +1,14 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_CHIP_T_MACHINE: 14
+  response: 612F105625844008C
+- expected_values:
+    HARDTOP_CHIP_T_MACHINE: 26
+  response: 612F1056258440104
+- expected_values:
+    HARDTOP_CHIP_T_MACHINE: 50
+  response: 612F10562584401F4
+- expected_values:
+    HARDTOP_CHIP_T_MACHINE: 78
+  response: 612F105625844030C

@@ -1,0 +1,14 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_RAW_ELEC_WASTEGATE: 1.17285
+  response: 612F10562465404B1
+- expected_values:
+    HARDTOP_RAW_ELEC_WASTEGATE: 1.24609
+  response: 612F10562465404FC
+- expected_values:
+    HARDTOP_RAW_ELEC_WASTEGATE: 1.26074
+  response: 612F105624654050B
+- expected_values:
+    HARDTOP_RAW_ELEC_WASTEGATE: 21.5166
+  response: 612F1056246545611

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_INT_VLV_OPENING_ANG: 0
+  response: 612F10562581A0000
+- expected_values:
+    HARDTOP_INT_VLV_OPENING_ANG: -2.04688
+  response: 612F10562581AFEFA
+- expected_values:
+    HARDTOP_INT_VLV_OPENING_ANG: -1.98438
+  response: 612F10562581AFF02

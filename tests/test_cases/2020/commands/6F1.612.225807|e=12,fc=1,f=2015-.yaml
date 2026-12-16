@@ -1,0 +1,11 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_LAMBDA_CTRL_ADPT_1: 0.95907
+  response: 612F1056258077AC2
+- expected_values:
+    HARDTOP_LAMBDA_CTRL_ADPT_1: 1.00015
+  response: 612F1056258078004
+- expected_values:
+    HARDTOP_LAMBDA_CTRL_ADPT_1: 1.02124
+  response: 612F10562580782B7

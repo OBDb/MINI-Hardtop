@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258A6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_REL_ECCENTRIC_ANG: -227.3
+  response: 612F1056258A6F71F
+- expected_values:
+    HARDTOP_REL_ECCENTRIC_ANG: -204.4
+  response: 612F1056258A6F804
+- expected_values:
+    HARDTOP_REL_ECCENTRIC_ANG: -0.1
+  response: 612F1056258A6FFFF
