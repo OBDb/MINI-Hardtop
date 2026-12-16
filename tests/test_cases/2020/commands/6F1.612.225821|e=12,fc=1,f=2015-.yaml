@@ -1,0 +1,8 @@
+command_id: 6F1.612.225821|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_CTRL_UNIT_T: 15.75
+  response: 612F10462582155
+- expected_values:
+    HARDTOP_CTRL_UNIT_T: 36.75
+  response: 612F10462582171

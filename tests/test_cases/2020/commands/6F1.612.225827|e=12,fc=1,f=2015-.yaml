@@ -1,0 +1,11 @@
+command_id: 6F1.612.225827|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_DUTY_LAMBDA_PROBE: 0
+  response: 612F1056258270000
+- expected_values:
+    HARDTOP_DUTY_LAMBDA_PROBE: 20.29724
+  response: 612F10562582719FB
+- expected_values:
+    HARDTOP_DUTY_LAMBDA_PROBE: 24.25232
+  response: 612F1056258271F0B

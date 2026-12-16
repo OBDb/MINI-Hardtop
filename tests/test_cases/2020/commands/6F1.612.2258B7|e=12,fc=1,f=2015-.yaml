@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258B7|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_CURRENT_BRAKE_P: 0
+  response: 612F1046258B700
+- expected_values:
+    HARDTOP_CURRENT_BRAKE_P: 2.6
+  response: 612F1046258B71A

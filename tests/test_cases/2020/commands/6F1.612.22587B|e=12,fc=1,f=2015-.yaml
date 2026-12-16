@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_VARIABLE_VLV_TIM_MOTOR: 0
+  response: 612F10562587B0000
+- expected_values:
+    HARDTOP_VARIABLE_VLV_TIM_MOTOR: 32.75146
+  response: 612F10562587B14F6
+- expected_values:
+    HARDTOP_VARIABLE_VLV_TIM_MOTOR: -0.92773
+  response: 612F10562587BFF68

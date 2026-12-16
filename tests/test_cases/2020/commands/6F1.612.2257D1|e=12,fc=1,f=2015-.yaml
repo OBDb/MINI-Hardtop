@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257D1|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_P_SUCTION_JET_PMP: 97.83984
+  response: 612F1056257D161D7
+- expected_values:
+    HARDTOP_P_SUCTION_JET_PMP: 97.99609
+  response: 612F1056257D161FF
+- expected_values:
+    HARDTOP_P_SUCTION_JET_PMP: 98
+  response: 612F1056257D16200

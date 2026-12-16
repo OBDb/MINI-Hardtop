@@ -1,0 +1,11 @@
+command_id: 6F1.612.224617|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_REDUCED_TQ_ELEC: 0
+  response: 612F1056246170000
+- expected_values:
+    HARDTOP_REDUCED_TQ_ELEC: -14
+  response: 612F105624617FF74
+- expected_values:
+    HARDTOP_REDUCED_TQ_ELEC: -3.6
+  response: 612F105624617FFDC

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225812|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_AIR_MASS_FLOW_AIR_16: 0
+  response: 612F1056258120000
+- expected_values:
+    HARDTOP_AIR_MASS_FLOW_AIR_16: 50.8
+  response: 612F10562581201FC
+- expected_values:
+    HARDTOP_AIR_MASS_FLOW_AIR_16: 115.1
+  response: 612F105625812047F

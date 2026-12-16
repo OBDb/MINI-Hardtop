@@ -1,0 +1,11 @@
+command_id: 6F1.612.224423|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_OIL_P_REGULATOR_D: 0
+  response: 612F1056244230000
+- expected_values:
+    HARDTOP_OIL_P_REGULATOR_D: -0.00317
+  response: 612F105624423FF98
+- expected_values:
+    HARDTOP_OIL_P_REGULATOR_D: -6.1037018951994385e-05
+  response: 612F105624423FFFE

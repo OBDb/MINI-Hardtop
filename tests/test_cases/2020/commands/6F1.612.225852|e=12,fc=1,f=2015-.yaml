@@ -1,0 +1,14 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_BATSENS_BAT_POWER: -7.76
+  response: 612F105625852258C
+- expected_values:
+    HARDTOP_BATSENS_BAT_POWER: -0.5
+  response: 612F10562585226F7
+- expected_values:
+    HARDTOP_BATSENS_BAT_POWER: 0.08
+  response: 612F1056258522714
+- expected_values:
+    HARDTOP_BATSENS_BAT_POWER: 12.22
+  response: 612F1056258522973

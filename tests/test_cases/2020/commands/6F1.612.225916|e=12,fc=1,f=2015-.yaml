@@ -1,0 +1,11 @@
+command_id: 6F1.612.225916|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_REL_ST_CHG_LOW_V_BAT: 93.5
+  response: 612F104625916BB
+- expected_values:
+    HARDTOP_REL_ST_CHG_LOW_V_BAT: 94
+  response: 612F104625916BC
+- expected_values:
+    HARDTOP_REL_ST_CHG_LOW_V_BAT: 94.5
+  response: 612F104625916BD

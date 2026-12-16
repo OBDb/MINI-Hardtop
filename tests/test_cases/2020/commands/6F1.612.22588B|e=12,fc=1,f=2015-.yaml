@@ -1,0 +1,8 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TIME_SINCE_ENG: 0
+  response: 612F10562588B0000
+- expected_values:
+    HARDTOP_TIME_SINCE_ENG: 655
+  response: 612F10562588BFFFF

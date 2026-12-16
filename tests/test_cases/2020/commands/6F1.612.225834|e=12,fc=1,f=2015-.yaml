@@ -1,0 +1,11 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_AMBIENT_P_SENS: 97.84375
+  response: 612F10562583461D8
+- expected_values:
+    HARDTOP_AMBIENT_P_SENS: 97.98047
+  response: 612F10562583461FB
+- expected_values:
+    HARDTOP_AMBIENT_P_SENS: 98
+  response: 612F1056258346200

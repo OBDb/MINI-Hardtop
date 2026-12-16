@@ -1,0 +1,11 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_MASS_FLOW_TANK: 0
+  response: 612F10562584D0000
+- expected_values:
+    HARDTOP_MASS_FLOW_TANK: 0.99727
+  response: 612F10562584D09F9
+- expected_values:
+    HARDTOP_MASS_FLOW_TANK: 2.70391
+  response: 612F10562584D1B0A

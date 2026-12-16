@@ -1,0 +1,11 @@
+command_id: 6F1.612.22597F|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_BAT_POWER: -10.88
+  response: 612F10562597F093C
+- expected_values:
+    HARDTOP_BAT_POWER: 1.76
+  response: 612F10562597F09DA
+- expected_values:
+    HARDTOP_BAT_POWER: 8.48
+  response: 612F10562597F0A2E

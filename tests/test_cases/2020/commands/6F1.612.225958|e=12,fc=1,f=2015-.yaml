@@ -1,0 +1,11 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_CYL_HEAD_T_RAW: 56.86
+  response: 612F1056259580CE4
+- expected_values:
+    HARDTOP_CYL_HEAD_T_RAW: 110.16
+  response: 612F1056259580EF9
+- expected_values:
+    HARDTOP_CYL_HEAD_T_RAW: 110.96
+  response: 612F1056259580F01

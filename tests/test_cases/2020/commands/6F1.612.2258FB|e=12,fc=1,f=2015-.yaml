@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258FB|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_DELTA_PROBE_OFFSET: 0.00024
+  response: 612F1056258FB0008
+- expected_values:
+    HARDTOP_DELTA_PROBE_OFFSET: 0.00427
+  response: 612F1056258FB008C
+- expected_values:
+    HARDTOP_DELTA_PROBE_OFFSET: 0.00452
+  response: 612F1056258FB0094

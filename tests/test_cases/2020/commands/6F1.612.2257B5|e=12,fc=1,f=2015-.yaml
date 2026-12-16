@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_GEN_SPD: 0
+  response: 612F1056257B50000
+- expected_values:
+    HARDTOP_GEN_SPD: 4607
+  response: 612F1056257B511FF
+- expected_values:
+    HARDTOP_GEN_SPD: 6426
+  response: 612F1056257B5191A

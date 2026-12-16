@@ -1,0 +1,11 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TGT_INT_MANIFOLD_P: 0
+  response: 612F10562573A0000
+- expected_values:
+    HARDTOP_TGT_INT_MANIFOLD_P: 8.98438
+  response: 612F10562573A08FC
+- expected_values:
+    HARDTOP_TGT_INT_MANIFOLD_P: -2.6875
+  response: 612F10562573AFD50

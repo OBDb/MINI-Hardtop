@@ -1,0 +1,14 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_ECT_SENS_SIG_V: 17.06055
+  response: 612F1056258500DA6
+- expected_values:
+    HARDTOP_ECT_SENS_SIG_V: 23.74023
+  response: 612F10562585012FE
+- expected_values:
+    HARDTOP_ECT_SENS_SIG_V: 31.25977
+  response: 612F1056258501902
+- expected_values:
+    HARDTOP_ECT_SENS_SIG_V: 64.91211
+  response: 612F10562585033EE

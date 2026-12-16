@@ -1,0 +1,11 @@
+command_id: 6F1.612.224536|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_BOOST_P_CTRL_DIFF_1: -27.1625
+  response: 612F105624536F783
+- expected_values:
+    HARDTOP_BOOST_P_CTRL_DIFF_1: -3.25
+  response: 612F105624536FEFC
+- expected_values:
+    HARDTOP_BOOST_P_CTRL_DIFF_1: -3.1875
+  response: 612F105624536FF01

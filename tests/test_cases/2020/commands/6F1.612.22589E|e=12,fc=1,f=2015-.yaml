@@ -1,0 +1,11 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TGT_ECCENTRIC_ANG: 25.4
+  response: 612F10562589E00FE
+- expected_values:
+    HARDTOP_TGT_ECCENTRIC_ANG: 77.1
+  response: 612F10562589E0303
+- expected_values:
+    HARDTOP_TGT_ECCENTRIC_ANG: 254
+  response: 612F10562589E09EC

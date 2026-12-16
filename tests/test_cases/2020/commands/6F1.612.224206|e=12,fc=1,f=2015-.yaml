@@ -1,0 +1,11 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_MASS_FLOW_THROUGH_1: 0
+  response: 612F1056242060000
+- expected_values:
+    HARDTOP_MASS_FLOW_THROUGH_1: 15.875
+  response: 612F10562420601FC
+- expected_values:
+    HARDTOP_MASS_FLOW_THROUGH_1: 132.9375
+  response: 612F105624206109E

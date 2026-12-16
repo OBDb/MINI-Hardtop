@@ -1,0 +1,26 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 13.28
+  response: 612F1056258AC0530
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 13.37
+  response: 612F1056258AC0539
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 13.47
+  response: 612F1056258AC0543
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 14.1
+  response: 612F1056258AC0582
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 14.7
+  response: 612F1056258AC05BE
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 14.8
+  response: 612F1056258AC05C8
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 14.9
+  response: 612F1056258AC05D2
+- expected_values:
+    HARDTOP_TERMINAL_V_ELEC: 15
+  response: 612F1056258AC05DC

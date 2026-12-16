@@ -1,0 +1,14 @@
+command_id: 6F1.612.224600|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_THROTTLE_VLV_ANG_REL: 8.83789
+  response: 612F105624600016A
+- expected_values:
+    HARDTOP_THROTTLE_VLV_ANG_REL: 12.54883
+  response: 612F1056246000202
+- expected_values:
+    HARDTOP_THROTTLE_VLV_ANG_REL: 31.12793
+  response: 612F10562460004FB
+- expected_values:
+    HARDTOP_THROTTLE_VLV_ANG_REL: 262.10938
+  response: 612F10562460029F0

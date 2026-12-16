@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_MEDIUM_V_RAIL_P_SENS: 1.5979
+  response: 612F1056259E81474
+- expected_values:
+    HARDTOP_MEDIUM_V_RAIL_P_SENS: 1.79565
+  response: 612F1056259E816FC
+- expected_values:
+    HARDTOP_MEDIUM_V_RAIL_P_SENS: 1.87744
+  response: 612F1056259E81808
+- expected_values:
+    HARDTOP_MEDIUM_V_RAIL_P_SENS: 3.98804
+  response: 612F1056259E8330C

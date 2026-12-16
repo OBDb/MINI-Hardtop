@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    HARDTOP_INT_MANIFOLD_P_P: 83.21875
+  response: 612F1056257CA5338
+- expected_values:
+    HARDTOP_INT_MANIFOLD_P_P: 87.98438
+  response: 612F1056257CA57FC
+- expected_values:
+    HARDTOP_INT_MANIFOLD_P_P: 89.00781
+  response: 612F1056257CA5902
+- expected_values:
+    HARDTOP_INT_MANIFOLD_P_P: 121.26562
+  response: 612F1056257CA7944
